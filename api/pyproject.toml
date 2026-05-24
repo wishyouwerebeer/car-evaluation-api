@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "car-evaluation-api"
+version = "0.1.0"
+description = "FastAPI application for Car Evaluation classification"
+authors = ["MLOps Engineer"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10.4"
+fastapi = "^0.111.0"
+uvicorn = "^0.29.0"
+scikit-learn = "^1.4.2"
+pandas = "^2.2.2"
+numpy = "^1.26.4"
+requests = "^2.31.0"
+joblib = "^1.4.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
