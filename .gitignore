@@ -1,0 +1,24 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+api/.venv/
+
+# Byte-compiled / optimized Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS System Files
+.DS_Store
+
+# IDE configuration files
+.vscode/
+.idea/
+
+# --- OPTIONAL MLOPS SECTION ---
+# In standard MLOps, we usually do not push data and models to GitHub.
+# If you want to keep them OFF of GitHub, uncomment the two lines below:
+*.pkl
+*.csv
